@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/README.md
+!/START-HERE.txt
+!/THIRD-PARTY.txt
+!/SHA256SUMS.txt
+!/BUILD.md
+!/LICENSE
+!/FileLocker.spec
+!/build.py
+!/app/
+!/app/*.py
+!/app/tests/
+!/app/tests/*.py
