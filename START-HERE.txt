@@ -1,0 +1,29 @@
+FILELOCKER  /  NEOHM LABS
+Windows x64  |  December 2026
+
+Start small. Make a throwaway folder with a copy of one file.
+
+1. Extract the ZIP. Open FileLocker.exe. It runs without a separate Python installation.
+   This build is unsigned. Verify the source and checksum before running it.
+2. Choose a dedicated key folder outside anything you plan to lock.
+   Keep your passphrase or recovery code separate. Keep the entire key folder backed up offline.
+3. Add your test folder. Use Lock selected, then Unlock selected. Open the restored file.
+   Locking can permanently remove originals. Unlock selected can remove the archive.
+   Back up important originals independently before using FileLocker.
+4. For an extra encrypted copy, select the recovery option BEFORE locking.
+   Allow room for the archive and any extra copy. A key alone cannot restore deleted data.
+5. To move PCs, take the complete key folder and your locked archives.
+   Select the existing folder containing FileLocker.master. Have your passphrase or
+   recovery code ready. Your Windows PIN may stay behind. Try Recover on a test copy.
+6. Refresh backups after each new lock and after changing credentials.
+   Closing the app leaves unlocked files readable. Press F1 for more help.
+
+Use ordinary local files and folders. Cloud placeholders, links and some special
+file attributes may prevent locking. Keep a separate backup of your originals.
+No independent security audit is represented here.
+
+Our mission is to make mathematics easier to learn, especially for students who can’t afford a tutor. We study how AI solves problems and build tools that help teachers and students work through them together.
+
+https://neohmlabs.com/#mission
+Feedback   https://neohmlabs.com/aadityapaudel/#contact
+Never send us files, passwords, recovery codes or keys.

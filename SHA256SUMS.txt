@@ -1,0 +1,2 @@
+1ad03994bb0a2ec260bdacbd505efb86599907863cd4e659a3c36246211f0175  FileLocker-Windows-x64.zip
+35e190a34ee0d6f6b7673753df23e3c92a8c5fa35c91fac2b4d3b729e25d4cbc  FileLocker.exe
