@@ -66,6 +66,28 @@ Use F1 → Agent safety. Give the agent a restricted workspace. Names, other cop
 
 ![Agent safety explains what an agent could still see or delete.](docs/09-safety.png)
 
+## Same letter. Every byte.
+
+We tested the v1.0.1 Python archive on Windows with two disposable examples. We closed and reopened the key store before unlocking, then used a separate recovery copy after the working archive was gone. Each result matched the original byte for byte.
+
+**A letter.txt** · 36 bytes · SHA-256
+
+```
+before       0f22bf23002c4bc063ed24ad914d0b07e3d675375908542cee1269fd3756f9f2
+unlocked     0f22bf23002c4bc063ed24ad914d0b07e3d675375908542cee1269fd3756f9f2
+recovered    0f22bf23002c4bc063ed24ad914d0b07e3d675375908542cee1269fd3756f9f2
+```
+
+**Binary.bin** · 8,388,864 bytes · SHA-256
+
+```
+before       3b5013c594c83f64be0f38fb5a63c21f4e59141933c56b26d4dd2e480be6fddb
+unlocked     3b5013c594c83f64be0f38fb5a63c21f4e59141933c56b26d4dd2e480be6fddb
+recovered    3b5013c594c83f64be0f38fb5a63c21f4e59141933c56b26d4dd2e480be6fddb
+```
+
+Compare the readable file before locking and after restoring it. These checks cover the contents of the two examples. They say nothing about permissions or timestamps. [Try the walkthrough](https://neohmlabs.com/products/filelocker/#proof).
+
 ## What would you put behind the lock?
 
 ### At home
