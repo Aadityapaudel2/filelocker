@@ -1,34 +1,70 @@
 # FileLocker
 
-**You gave an AI agent permission to clean up your drive. Did you mean to give it permission to read your diary?**
+**You asked your AI agent to clean up the drive. Did you just give it permission to read your family’s letters?**
 
-> “I’m running out of space. Find the duplicates and clean things up.”
+A folder called “Old files” could hold the last letter someone ever wrote you. An agent with access might open it, change it or decide it’s a duplicate. Pick what stays private before you press Enter.
 
-You meant the installers in Downloads. The agent finds two folders of family videos. Same names. Same sizes. One is on your PC. The other is on the drive you bought specifically so you’d have a second copy.
-
-**To the agent, it’s a duplicate. To you, it’s the backup.**
-
-Now imagine the cleanup went perfectly. Nothing went missing. Could the agent still have opened your tax return, a client contract or the letter you never sent?
-
-If either question made you glance at a folder on your own computer, we built FileLocker for you.
-
-**[Download FileLocker for Windows x64](https://github.com/Aadityapaudel2/filelocker/releases/download/v1.0.0/FileLocker-Windows-x64.zip)** · [Release and checksums](https://github.com/Aadityapaudel2/filelocker/releases/tag/v1.0.0) · [Recovery guide](START-HERE.txt) · [Source](app/)
+**[See the nine screenshots](#your-first-lock-in-pictures)** · **[Download FileLocker for Windows x64](https://github.com/Aadityapaudel2/filelocker/releases/download/v1.0.1/FileLocker-Windows-x64.zip)** · [Release and checksums](https://github.com/Aadityapaudel2/filelocker/releases/tag/v1.0.1) · [Recovery guide](START-HERE.txt) · [Source](app/)
 
 Free and open source under the [MIT License](LICENSE). Works offline. No FileLocker account required.
 
-## Before you give an agent the keyboard
+## Your first lock, in pictures
 
-FileLocker encrypts a file or a whole folder on your PC. You choose where the keys live. You can save the path once, then lock and unlock it from the same list.
+These are actual Windows app screens with disposable files. **Locking can permanently remove originals.** Keep a separate backup. Select a screenshot to see it full size.
 
-Here’s how we’d use it for that cleanup.
+### 1. Choose where the keys live
 
-1. **Back up the originals first.** Test FileLocker on a disposable copy. Locking can permanently remove the original.
-2. **Choose a separate key drive.** Keep your passphrase and recovery code somewhere the agent can’t reach. Back up the entire key folder securely.
-3. **Lock the private folder.** Tick the recovery option first if you want an extra encrypted copy in the key folder. Let verification finish. If you keep the original folder, it stays readable.
-4. **Take the keys offline.** Close FileLocker and safely disconnect the key drive and your backup. Give the agent access only to the workspace it needs.
-5. **When the work is done,** end the agent’s access before reconnecting the drive. Unlock what you need. Lock it again when you’re finished. Closing the app leaves unlocked files readable.
+Extract the Windows ZIP and run FileLocker.exe. Pick an empty key folder outside the folder you’ll lock. A removable drive works. For this example, choose a passphrase of at least 16 characters and confirm it. If you choose a PIN instead, save the one-time recovery code separately. Never share it.
 
-**An agent with write access can still delete an encrypted archive.** Encryption protects the contents while locked. A separate, disconnected backup gives you a way back if the archive disappears. A key alone can’t bring back a deleted file.
+![FileLocker setup offers a PIN or a passphrase. The input is empty.](docs/01-setup.png)
+
+### 2. Start with a copy
+
+Make a practice folder with two disposable files. We called ours Family letters. Keep the originals backed up elsewhere. Under Saved items, click Add folder… and choose that practice folder. For one file, use Add file / archive… instead.
+
+![The main window with Add folder beside the empty Saved items list.](docs/02-home.png)
+
+### 3. Give yourself a way back
+
+Select the Unlocked row. Tick Keep an encrypted recovery copy before locking. It uses space in the key folder. Close any open files, click Lock selected and check the paths. A single file is removed automatically after verification. Folders have one more decision.
+
+![Family letters selected with the recovery checkbox on.](docs/03-ready.png)
+
+### 4. Read this before you say Yes
+
+FileLocker verified both files in the archive. Yes rechecks it and permanently removes the readable folder. No keeps both copies, so an agent could still read the original. We chose Yes for the disposable folder.
+
+![The verification dialog asks whether to permanently remove the original folder.](docs/04-confirm.png)
+
+### 5. Check the row, then take the keys offline
+
+Locked beside Family letters is the status that matters. UNLOCKED at the top means you’re signed in. Back up the full key folder and the archive separately. Close the app and safely disconnect the key drive and backups before granting access.
+
+![The saved folder says Locked and the progress bar is full.](docs/05-locked.png)
+
+### 6. Bring the folder back
+
+End the agent’s access. Reconnect your key drive, sign in, select the Locked row and click Unlock selected. It restores the original path and removes the archive after verification. Open the files and check them. They stay readable until you lock them again.
+
+![Family letters is Unlocked again at the original path.](docs/06-unlocked.png)
+
+### 7. Practice a rescue
+
+Click Recover…, choose the saved version and click Restore to folder…. Pick a separate, empty folder outside the key folder. Open the restored files. The encrypted recovery copy stays available. A key alone cannot replace a deleted archive.
+
+![Recovery dialog showing the test version of Family letters and Restore to folder.](docs/07-recover.png)
+
+### 8. Get help offline
+
+Press F1 or click Help. Start here walks you through a first lock. Use the Recovery and Keys & PIN tabs for a move to another computer. Bring the entire key folder, your archives and your passphrase or recovery code.
+
+![The new Start here tab in FileLocker Help.](docs/08-help.png)
+
+### 9. Before the next prompt
+
+Use F1 → Agent safety. Give the agent a restricted workspace. Names, other copies and unlocked files may still be visible. An agent with write access can delete encrypted files. Keep independent offline backups. An agent controlling your account could capture credentials or change the software.
+
+![Agent safety explains what an agent could still see or delete.](docs/09-safety.png)
 
 ## What would you put behind the lock?
 

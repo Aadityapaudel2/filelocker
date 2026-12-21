@@ -29,7 +29,7 @@ class WindowTests(unittest.TestCase):
             root.update()
             notebook = next(w for w in panel.winfo_children()[0].winfo_children()
                             if isinstance(w, locker.ttk.Notebook))
-            self.assertEqual(len(notebook.tabs()), 4)
+            self.assertEqual([notebook.tab(tab, 'text') for tab in notebook.tabs()], [name for name, _ in locker.help_topics()])
             for tab, (title, entries) in zip(notebook.tabs(),locker.help_topics()):
                 notebook.select(tab)
                 root.update()

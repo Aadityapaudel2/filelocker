@@ -12,3 +12,6 @@
 !/app/*.py
 !/app/tests/
 !/app/tests/*.py
+
+!/docs/
+!/docs/*.png

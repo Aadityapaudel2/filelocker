@@ -53,6 +53,21 @@ def recovery_rows(keys):
 
 def help_topics():
     return [
+        ('Start here', [
+            ('1   Try something you can afford to lose.', 'Make a folder with a copy of one photo. Open the photo first. Keep the real one somewhere safe.'),
+            ('2   Add folder…', 'Under Saved items, choose your practice folder. The row says Unlocked. Adding a path only saves a shortcut.'),
+            ('3   Want a second way back?', 'Tick Keep an encrypted recovery copy before locking. This uses extra space in the key folder. Keep a separate backup offline too.'),
+            ('4   Lock selected', 'Select the row. Close open files. Check both paths before you confirm. For a folder, wait for verification. Yes permanently removes the original. No leaves it readable beside the archive.'),
+            ('5   Check the result.', 'Look for Locked in Saved items. UNLOCKED at the top means you signed in. The row tells you about your files.'),
+            ('6   Unlock selected', 'This restores the saved path and removes the archive after verification. Open the photo again. Try Recover if you kept a recovery copy.'),
+        ]),
+        ('Agent safety', [
+            ('Before you hand over the keyboard', 'Let your agent work in a separate folder. Give it only the files it needs. Close open documents and lock sensitive folders first.'),
+            ('What can it still see?', 'Names, paths, sizes and other readable copies may give things away. An agent can still read unlocked files, open documents and exports.'),
+            ('What if it deletes the archive?', 'Write access can let an agent erase encrypted files too. Keep independent backups of your files and the full key folder offline. Test a restore.'),
+            ('Take the keys with you.', 'Once verification finishes, close FileLocker and safely eject the key drive. Keep the recovery code separate. End agent access before reconnecting.'),
+            ('One important limit', 'An agent controlling your Windows account may capture passwords or alter software. Use a separate, restricted environment for untrusted work.'),
+        ]),
         ('Lock & unlock', [
             ('first time? try a throwaway file.', 'Lock it. Unlock it. Open it. Now try the important stuff.'),
             ('where did my file go?', 'Lock file makes a .locked file beside the original. Once verified, the original is removed. Unlock brings it back and removes the locked copy.'),
