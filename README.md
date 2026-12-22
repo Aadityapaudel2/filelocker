@@ -1,8 +1,12 @@
 # FileLocker
 
-**You asked your AI agent to clean up the drive. Did you just give it permission to read your family’s letters?**
+**Are you worried about AI agents looking through work you never meant them to see?**
 
-A folder called “Old files” could hold the last letter someone ever wrote you. An agent with access might open it, change it or decide it’s a duplicate. Pick what stays private before you press Enter.
+**Do you want to secure your private files before handing over your computer?**
+
+A deleted file can sometimes be restored from a backup. A private file that has been read, scanned, or quietly carried out in a log can never be unread.
+
+FileLocker encrypts private files and folders locally on Windows. Keep the keys on a separate drive you can physically unplug. Once you’ve removed the readable original, closed FileLocker and disconnected the drive, an agent without the keys can’t read the contents of the locked archive.
 
 **[See the nine screenshots](#your-first-lock-in-pictures)** · **[Download FileLocker for Windows x64](https://github.com/Aadityapaudel2/filelocker/releases/download/v1.0.1/FileLocker-Windows-x64.zip)** · [Release and checksums](https://github.com/Aadityapaudel2/filelocker/releases/tag/v1.0.1) · [Recovery guide](START-HERE.txt) · [Source](app/)
 
@@ -88,7 +92,7 @@ recovered    3b5013c594c83f64be0f38fb5a63c21f4e59141933c56b26d4dd2e480be6fddb
 
 Compare the readable file before locking and after restoring it. These checks cover the contents of the two examples. They say nothing about permissions or timestamps. [Try the walkthrough](https://neohmlabs.com/products/filelocker/#proof).
 
-## What would you put behind the lock?
+## A closed door still matters
 
 ### At home
 
